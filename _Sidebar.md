@@ -1,6 +1,6 @@
 ## Programação
 
-* NXC para Linux
+* [NXC para Linux](https://github.com/UnbDroid/SEK/wiki/NXC-para-Linux)
 * Giroscópio
 * Escrita e leitura de arquivos
 * Fazendo códigos para calibragem
