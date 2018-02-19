@@ -9,9 +9,9 @@ Além de instalar o compilador, vamos configura-lo para compilar diretamente atr
 Os arquivos que iremos utilizar está na pasta [NXC para Linux](https://github.com/UnbDroid/SEK/tree/master/NXC%20para%20Linux).
 
 * ```teste.nxc``` é um arquivo que simplesmente contém um ```HelloWorld``` para testar se o arquivo compilou.
-* ```config.c``` é um arquivo que quando compilado e executado, instala o necessário. Caso não dê certo, leia o ```nxtlinux.txt```. Não usaremos essa abordagem porque pode trazer mais problemas e portanto será explicado como instalar manualmente.
+* ```config.py``` é um arquivo que quando executado, instala o necessário. Caso não dê certo, leia o ```nxtlinux.txt```. Não usaremos essa abordagem porque pode trazer mais problemas e portanto será explicado como instalar manualmente.
 * ```C.sublime-build``` é um arquivo que faz automaticamente a compilação de um arquivo ```.c```
-* ```Default (Linux).sublime-keymap``` é um arquivo de configuração para ao apertar ```Alt```+```Shift```+```F```, fazer a identação de um código(de acordo com algumas regras)
+* ```Default (Linux).sublime-keymap``` é um arquivo de configuração para ao apertar ```Alt```+```Shift```+```F```, fazer a identação de um código(de acordo com algumas regras). Não utilizaremos nesse tutorial.
 * ```nxc.sublime-build``` é um arquivo responsável para compilar o NXC e enviar diretamente para o cérebro conectado.
 * ```nxc.sublime-syntax``` é um arquivo para a linguagem NXC, que não é padrão do sublime e portanto temos que dizer as regras relacionadas, tais como cores de palavras fixas, cores de funções entre outras coisas. É importante dizer que é facilmente editavel e ainda não está completo para uma boa leitura de um código.
 * ```45-legonxt.rules``` é um arquivo de configuração utilizado na instalação.
@@ -69,3 +69,6 @@ cp nxc.sublime-syntax ~/.config/sublime-text-3/Packages/
 
 Uma alternativa para a sintaxe é utilizar a mesma do ```C```. Contudo, ele não identifica algumas funções e palavras que para o NXC são palavras-chave, mas para o ```C``` não. Para fazer isso, caso não saiba, procure alguém que possa te ajudar nesse caso.
 
+## Compilando e enviando através de Bluetooth
+
+Ainda a ser feito, você pode contribuir escrevendo essa parte!
