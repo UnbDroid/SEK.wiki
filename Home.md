@@ -27,7 +27,7 @@ Abaixo contém alguns tutoriais de como utilizar alguns códigos. Assim que poss
 :----------------------------------------------:|:------------------------------------:
 [Abdullah](https://github.com/abdullah-zaiter)  |[Bê](https://github.com/LucasBamidele)
 [Luan](https://github.com/luanharaujo)          |[Bruno](https://github.com/bandreghetti)
-[Natália](https://github.com/natalia-at)        |[Daniel Ervilha]
+[Natália](https://github.com/natalia-at)        |Daniel Ervilha
 [Schiavini](https://github.com/lschiavini)      |[Sara](https://github.com/orgs/UnbDroid/people/saragc1)
 [Minibau](https://github.com/minibauchspiess)   |
 Johnny                                          | 
