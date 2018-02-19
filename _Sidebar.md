@@ -1,4 +1,4 @@
-* Programação
+## Programação
     * NXC para Linux
     * Giroscópio
     * Escrita e leitura de arquivos
@@ -10,8 +10,8 @@
     * [Comunicação entre dois cérebros](https://github.com/UnbDroid/SEK/wiki/Comunicacao-entre-dois-cerebros)
     * Paralelismo
     * Modularização de Códigos
-* Estrutura mecânica
+## Estrutura mecânica
     * Posição de rodas e esteiras
     * Concentração e distribuição do peso
-* Competição
+## Competição
     * Cuidados
