@@ -12,6 +12,8 @@ Abaixo contém alguns tutoriais de como utilizar alguns códigos. Assim que poss
     * [ ] [Musicas, tons e frequências](https://github.com/UnbDroid/SEK/wiki/Musicas,-tons-e-frequencias)
     * [ ] [Debugando códigos](https://github.com/UnbDroid/SEK/wiki/Debugando-codigos)
     * [X] [Comunicação entre dois cérebros](https://github.com/UnbDroid/SEK/wiki/Comunicacao-entre-dois-cerebros)
+        * [X] [Bluetooth](https://github.com/UnbDroid/SEK/wiki/Bluetooth)
+        * [ ] [Cabos](https://github.com/UnbDroid/SEK/wiki/Cabos)
     * [ ] [Paralelismo](https://github.com/UnbDroid/SEK/wiki/Paralelismo)
     * [ ] [Modularização](https://github.com/UnbDroid/SEK/wiki/Modularizacao)
 * Estrutura mecânica
