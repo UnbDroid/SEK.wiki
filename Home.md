@@ -2,7 +2,7 @@ Este repositório, como consta o README é para organização de arquivos e info
 
 Abaixo contém alguns tutoriais de como utilizar alguns códigos. Assim que possivel, os tutoriais serão feitos. Você pode contribuir com os tutoriais ou mesmo criar códigos exemplos para poderem serem referenciados nos tutoriais aqui presentes.
 
-* Programação
+* [Programação](https://github.com/UnbDroid/SEK/wiki/Programacao)
     * [X] [NXC para Linux](https://github.com/UnbDroid/SEK/wiki/NXC-para-Linux)
     * [ ] [Giroscópio](https://github.com/UnbDroid/SEK/wiki/Giroscopio)
     * [ ] [Manipulando arquivos](https://github.com/UnbDroid/SEK/wiki/Manipulando-arquivos)
@@ -16,11 +16,11 @@ Abaixo contém alguns tutoriais de como utilizar alguns códigos. Assim que poss
         * [ ] [Cabos](https://github.com/UnbDroid/SEK/wiki/Cabos)
     * [ ] [Paralelismo](https://github.com/UnbDroid/SEK/wiki/Paralelismo)
     * [ ] [Modularização](https://github.com/UnbDroid/SEK/wiki/Modularizacao)
-* Estrutura mecânica
+* [Estrutura Mecânica](https://github.com/UnbDroid/SEK/wiki/Estrutura-Mecanica)
     * [ ] [Posição de rodas e esteiras](https://github.com/UnbDroid/SEK/wiki/Posicao-de-rodas-e-esteiras)
     * [ ] [Concentração e distribuição do peso](https://github.com/UnbDroid/SEK/wiki/Concentracao-e-distribuicao-do-peso)
-* Competição
-    * [ ] [Cuidados com pilhas](https://github.com/UnbDroid/SEK/wiki/Cuidados-com-pilhas)
+* [Competição](https://github.com/UnbDroid/SEK/wiki/Competicao)
+    * [X] [Cuidados com pilhas](https://github.com/UnbDroid/SEK/wiki/Cuidados-com-pilhas)
 
 # Participações:
 
