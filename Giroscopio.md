@@ -6,10 +6,10 @@ Como nas competições esse sensor foi mais utilizado para calcular o ângulo de
 
 Um exemplo de código que realiza essa integração e de uso do sensor pode ser vista abaixo.
 
-`
+``
 SetSensorHTGyro(GYRO);
 
-# Admite-se que o robô estará girando na posição correta.
+/* Admite-se que o robô estará girando na posição correta.*/
 sub GetAngle(float degrees){
     float angle = 0, gyro = 0;
     unsigned long time, prev_time;
@@ -21,6 +21,6 @@ sub GetAngle(float degrees){
         angle += gyro * (time - prev_time)/1000.0;
     }
 }
-`
+``
 
 Falta falar sobre o offset desse sensor.
