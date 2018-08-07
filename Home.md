@@ -44,7 +44,7 @@ Johnny                                          |
 
 ## SEK 2018
 SEKREDITA | SEKMANDA
-:-------------------------------------------------:|:---------------------------------------------------:|:------:
+:-------------------------------------------------:|:---------------------------------------------------:
 [Bitt](https://github.com/MatBitt)                |[Bianca](https://github.com/BiancaBoueri)
 [Isabella](https://github.com/isabellavidal)      |[Gonçalves](https://github.com/gabrielgcp)
 [Rosana](https://github.com/rosantori)            |[Renato](https://github.com/Skalwalker) 
