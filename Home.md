@@ -41,3 +41,11 @@ Johnny                                          |
 [Kayna](https://github.com/UmBeloGramadoVerde)    |[Matheus](https://github.com/MathCastro)             |[Bibi](https://github.com/glins97)
 [Rodrigo](https://github.com/DigoZM)              |[Metal](https://github.com/rafael-at97)              |[Takashi](https://github.com/Takashi-san)
 [Vieira](https://github.com/vieira-gabriel)       |[Rebeca](https://github.com/rebecahss)               |[Vanessa](https://github.com/vanessarg)
+
+## SEK 2018
+SEKREDITA | SEKMANDA
+:-------------------------------------------------:|:---------------------------------------------------:|:------:
+[Bitt](https://github.com/MatBitt)                |[Bianca](https://github.com/BiancaBoueri)
+[Isabella](https://github.com/isabellavidal)      |[Gonçalves](https://github.com/gabrielgcp)
+[Rosana](https://github.com/rosantori)            |[Renato](https://github.com/Skalwalker) 
+[Saman](https://github.com/PedroSaman)            |[Valesca](https://github.com/valsoares)
