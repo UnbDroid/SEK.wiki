@@ -3,6 +3,7 @@ Este repositório, como consta o README é para organização de arquivos e info
 Abaixo contém alguns tutoriais de como utilizar alguns códigos. Assim que possivel, os tutoriais serão feitos. Você pode contribuir com os tutoriais ou mesmo criar códigos exemplos para poderem serem referenciados nos tutoriais aqui presentes.
 
 * [Programação](https://github.com/UnbDroid/SEK/wiki/Programacao)
+    * [X] [Atualizando Firmware NXT](https://github.com/UnbDroid/SEK/wiki/Atualizando-Firmware-NXT)
     * [X] [NXC para Linux](https://github.com/UnbDroid/SEK/wiki/NXC-para-Linux)
     * [ ] [Giroscópio](https://github.com/UnbDroid/SEK/wiki/Giroscopio)
     * [ ] [Manipulando arquivos](https://github.com/UnbDroid/SEK/wiki/Manipulando-arquivos)
