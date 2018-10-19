@@ -50,7 +50,7 @@ Provavelmente o WINDOWS ainda não reconhecerá o cérebro, para resolver isto, 
 
 Selecione aquele que tem escrito LEGO ou NXT e clique em "Next", após a atualização do driver, e com o cérebro ainda ligado e conectado, siga os passos para instalação em WINDOWS.
 
-### Modo de atualização de firmware:
+### Modo de preparação do cérebro para atualização de firmware:
 
 Desconecte o cérebro do computador e retire as pilhas ou a bateria de alimentação, note que atrás das pilhas existe um botão preto de borracha, pressione esse botão por no menos 20 segundos e depois recoloque as pilhas/bateria e pressione o botão laranja (liga/desliga) do cérebro, caso ele continue a emitir o som TIC, TIC... está tudo certo.
 
