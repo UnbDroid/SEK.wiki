@@ -30,6 +30,7 @@
 
 ### Organização do Código
 
+* Estrutura de Projeto
 * Modularização
 
 ### Paralelismo
