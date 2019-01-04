@@ -39,7 +39,7 @@
 ### Sensores
 
 * Cor
-* Giroscópio
+* [Giroscópio](https://github.com/UnbDroid/SEK/wiki/Giroscopio)
 * Ultrassom
 
 ### Tratamento de Erros
