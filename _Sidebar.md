@@ -31,7 +31,7 @@
 ### Organização do Código
 
 * Estrutura de Projeto
-* Git Flow
+* [Git Flow](https://github.com/UnbDroid/SEK/wiki/%5BOrganização%5D-Git-Flow)
 * Modularização
 
 ### Paralelismo
