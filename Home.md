@@ -1,4 +1,4 @@
-# Sobre a SEK
+## Sobre a SEK
 
 Este repositório, como consta o README é para organização de arquivos e informações da SEK. Contudo, não deixe de ler o README somente porque essa mensagem está aqui.
 
