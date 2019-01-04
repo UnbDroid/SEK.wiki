@@ -6,9 +6,6 @@
 
 ## Programação
 
-* Modularização de Códigos
-* Debugando códigos
-
 ### Arquivos
 
 * Escrita
@@ -26,6 +23,10 @@
 
 * [Comunicação entre dois cérebros](https://github.com/UnbDroid/SEK/wiki/Comunicacao-entre-dois-cerebros)
 
+### Organização do Código
+
+* Modularização
+
 ### Paralelismo
 * Paralelismo
 
@@ -34,6 +35,10 @@
 * Giroscópio
 * Sensor US e filtragem
 * Sensores de cores e filtragem
+
+### Tratamento de Erros
+
+* Debugando códigos
 
 ## Estrutura Mecânica
 
