@@ -53,4 +53,4 @@
 
 ## Competição
 
-* Cuidados com pilhas
+* [Cuidados com pilhas](https://github.com/UnbDroid/SEK/wiki/Cuidados-com-pilhas)
