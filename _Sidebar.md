@@ -28,13 +28,14 @@
 * Modularização
 
 ### Paralelismo
+
 * Paralelismo
 
 ### Sensores
 
+* Cor
 * Giroscópio
-* Sensor US e filtragem
-* Sensores de cores e filtragem
+* Ultrassom
 
 ### Tratamento de Erros
 
