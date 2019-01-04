@@ -23,6 +23,10 @@
 
 * [Comunicação entre dois cérebros](https://github.com/UnbDroid/SEK/wiki/Comunicacao-entre-dois-cerebros)
 
+### Motores
+
+* Controle
+
 ### Organização do Código
 
 * Modularização
