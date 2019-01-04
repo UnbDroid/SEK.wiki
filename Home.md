@@ -25,6 +25,7 @@ Abaixo contém alguns tutoriais de como utilizar alguns códigos. Assim que poss
 
 # Sobre as Equipes Passadas:
 
+
 ## SEK 2016
 [SEKKSI](https://github.com/UnbDroid/sekksi2016)|SEKPHI
 :----------------------------------------------:|:------------------------------------:
@@ -44,7 +45,7 @@ Johnny                                          |
 [Vieira](https://github.com/vieira-gabriel)       |[Rebeca](https://github.com/rebecahss)               |[Vanessa](https://github.com/vanessarg)
 
 ## SEK 2018
-SEKREDITA | SEKMANDA
+[SEKREDITA](https://github.com/UnbDroid/SEKREDITA) | [SEKMANDA](https://github.com/UnbDroid/SEKMANDA-2018)
 :-------------------------------------------------:|:---------------------------------------------------:
 [Bitt](https://github.com/MatBitt)                |[Bianca](https://github.com/BiancaBoueri)
 [Isabella](https://github.com/isabellavidal)      |[Gonçalves](https://github.com/gabrielgcp)
