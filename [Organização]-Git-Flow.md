@@ -1,4 +1,4 @@
-# Git Flow
+## Git Flow
 
 O Git Flow será um atributo de extrema importancia para o repositório do seu projeto, evitando que códigos erroneos sejam executados durante a competição e garantindo que _builds_ funcionais não sejam perdidas na implementação de novas _features_.
 
@@ -34,14 +34,14 @@ Para vizualisar todas as branches disponíveis:
 git branch
 ```
 
-E para mudar seu ambiente de desenvolvimento para a __branch__ desejada:
+E para mudar seu ambiente de desenvolvimento para a _branch_ desejada:
 ```git
 git checkout nome_da_branch
 ````
 
-Após ter adicionado mudanças e realizado o __commit__ na sua __branch__, ao dar o __push__ você pode se deparar com um possível erro. Este erro é porque sua __branch__ ainda não existe no repositório remoto. Para corrigí-lo utilize o comando abaixo que realizará a ligação entre seu __branch__ local e remoto.
+Após ter adicionado mudanças e realizado o _commit_ na sua _branch_, ao dar o _push_ você pode se deparar com um possível erro. Este erro é porque sua _branch_ ainda não existe no repositório remoto. Para corrigí-lo utilize o comando abaixo que realizará a ligação entre seu _branch_ local e remoto.
 ````git
 git push --set-upstream origin nome_da_branch
 ````
 
-Quando todas as mudanças respectivas à __branch__ estiverem prontas e testadas, solicite uma aprovação de __pull request__ no repositório do Github.
+Quando todas as mudanças respectivas à _branch_ estiverem prontas e testadas, solicite uma aprovação de _pull request_ no repositório do Github.
