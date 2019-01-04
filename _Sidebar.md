@@ -9,35 +9,31 @@
 * Modularização de Códigos
 * Debugando códigos
 
-
 ### Arquivos
 
 * Escrita
 * Leitura
 
-### Comunicação
-
-* [Comunicação entre dois cérebros](https://github.com/UnbDroid/SEK/wiki/Comunicacao-entre-dois-cerebros)
+### Áudio
+* Musicas
+* Tons e Frequências
 
 ### Calibragem
 
 * Fazendo códigos para calibragem
+
+### Comunicação
+
+* [Comunicação entre dois cérebros](https://github.com/UnbDroid/SEK/wiki/Comunicacao-entre-dois-cerebros)
+
+### Paralelismo
+* Paralelismo
 
 ### Sensores
 
 * Giroscópio
 * Sensor US e filtragem
 * Sensores de cores e filtragem
-
-
-### Paralelismo
-* Paralelismo
-
-### Áudio
-* Musicas
-* Tons e Frequências
-
-
 
 ## Estrutura Mecânica
 
