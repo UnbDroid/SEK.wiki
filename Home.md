@@ -23,7 +23,7 @@ Abaixo contém alguns tutoriais de como utilizar alguns códigos. Assim que poss
 * [Competição](https://github.com/UnbDroid/SEK/wiki/Competicao)
     * [X] [Cuidados com pilhas](https://github.com/UnbDroid/SEK/wiki/Cuidados-com-pilhas)
 
-# Participações:
+# Sobre as Equipes Passadas:
 
 ## SEK 2016
 [SEKKSI](https://github.com/UnbDroid/sekksi2016)|SEKPHI
