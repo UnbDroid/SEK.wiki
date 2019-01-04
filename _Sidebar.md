@@ -31,6 +31,7 @@
 ### Organização do Código
 
 * Estrutura de Projeto
+* Git Flow
 * Modularização
 
 ### Paralelismo
