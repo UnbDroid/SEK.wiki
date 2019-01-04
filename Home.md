@@ -2,6 +2,18 @@
 
 ## Sobre Como Usar o Repositório
 
+
+### Modularização do Repositório
+
+```
+├── /
+│   ├── docs
+│   ├── src
+│   ├── firmware
+|   └── nxc_setup
+```
+
+
 Este repositório, como consta o README é para organização de arquivos e informações da SEK. Contudo, não deixe de ler o README somente porque essa mensagem está aqui.
 
 Abaixo contém alguns tutoriais de como utilizar alguns códigos. Assim que possivel, os tutoriais serão feitos. Você pode contribuir com os tutoriais ou mesmo criar códigos exemplos para poderem serem referenciados nos tutoriais aqui presentes.
