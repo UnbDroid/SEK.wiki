@@ -2,6 +2,7 @@
 
 ## Firmware
 
+* Atualizando o Firmware do NXT
 * [NXC para Linux](https://github.com/UnbDroid/SEK/wiki/NXC-para-Linux)
 
 ## Programação
