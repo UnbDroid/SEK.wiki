@@ -56,4 +56,4 @@
 ## Competição
 
 * [Cuidados com pilhas](https://github.com/UnbDroid/SEK/wiki/Cuidados-com-pilhas)
-* Dicas Gerais
+* [Dicas Gerais](https://github.com/UnbDroid/SEK/wiki/%5BCompetição%5D-Dicas-Gerais)
