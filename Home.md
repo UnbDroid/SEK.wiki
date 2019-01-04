@@ -27,10 +27,10 @@ Abaixo contém alguns tutoriais de como utilizar alguns códigos. Assim que poss
 * [Competição](https://github.com/UnbDroid/SEK/wiki/Competicao)
     * [X] [Cuidados com pilhas](https://github.com/UnbDroid/SEK/wiki/Cuidados-com-pilhas)
 
-# Sobre as Equipes Passadas:
+## Sobre as Equipes Passadas:
 
 
-## SEK 2016
+### SEK 2016
 [SEKKSI](https://github.com/UnbDroid/sekksi2016)|SEKPHI
 :----------------------------------------------:|:------------------------------------:
 [Abdullah](https://github.com/abdullah-zaiter)  |[Bê](https://github.com/LucasBamidele)
@@ -40,7 +40,7 @@ Abaixo contém alguns tutoriais de como utilizar alguns códigos. Assim que poss
 [Minibau](https://github.com/minibauchspiess)   |
 Johnny                                          | 
 
-## SEK 2017
+### SEK 2017
 [SEK-END](https://github.com/UnbDroid/SEK-END-2017)|[SEK-SABB](https://github.com/UnbDroid/SEK-Sabb-2017)|SEK-BIBI
 :-------------------------------------------------:|:---------------------------------------------------:|:------:
 [Adir](https://github.com/CarlosAdir)             |[Lucas](https://github.com/lucasaafaria)             |[Backhaus](https://github.com/NataliaBackhaus)
@@ -48,7 +48,7 @@ Johnny                                          |
 [Rodrigo](https://github.com/DigoZM)              |[Metal](https://github.com/rafael-at97)              |[Takashi](https://github.com/Takashi-san)
 [Vieira](https://github.com/vieira-gabriel)       |[Rebeca](https://github.com/rebecahss)               |[Vanessa](https://github.com/vanessarg)
 
-## SEK 2018
+### SEK 2018
 [SEKREDITA](https://github.com/UnbDroid/SEKREDITA) | [SEKMANDA](https://github.com/UnbDroid/SEKMANDA-2018)
 :-------------------------------------------------:|:---------------------------------------------------:
 [Bitt](https://github.com/MatBitt)                |[Bianca](https://github.com/BiancaBoueri)
