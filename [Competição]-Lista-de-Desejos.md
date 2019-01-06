@@ -1,10 +1,10 @@
 ### Mimos
 
-* EV3
-* Cremalheira
+* [ ] EV3
+* [ ] Cremalheira
 
 ### Necessidades
  
-* Caster Ball
-* Hi-Tecnic de Cor
-* Giroscópio
+* [ ] Caster Ball
+* [ ] Hi-Tecnic de Cor
+* [ ] Giroscópio
