@@ -1,6 +1,8 @@
 ## Configurando o Sensor
 
-Os sensores Ultrasonicos (US) são usados para medir distância. Os da lego permitem a leitura em centímetros e em polegadas. Para usa-los é necessário especificar a porta que ele será ligado e  escolher o modo de operação dele, normalmente usamos o “SetSensorLowspeed”. Para fazer uma leitura basta usar a função “SensorUS” como no exemplo 1.
+Os Sensores Ultrassônicos (US) são usados para medir distância. Nos sensores utilizados no Kit da Lego podemos realizas sua leitura em centímetros ou em polegadas. Para usá-los é necessário especificar a porta que ele será ligado e configurar o modo de operação dele como Lowspeed utilizando a função `SetSensorLowspeed()`. Para fazer uma leitura basta usar a função `SensorUS()`, essa função inclui um atraso de 15 milisegundos, pois o sensor não suporta leituras mais frequentes.
+
+Como o sensor ultrassônico utiliza o protocolo de comunicação [I2C](http://www.arduinobr.com/arduino/i2c-protocolo-de-comunicacao/) seu valor não pode ser lido pela função `Sensor(n)`.
 
 ## Filtros
 
@@ -8,7 +10,7 @@ Nem sempre as leituras dos sensores são boas. As vezes ela é imprecisa ou ent�
 
 ### Filtro de Mediana
 
-Esse filtro pega mais de uma leitura por iteração do código, ordena as leituras em um vetor e utiliza o valor mediano para ser considerado. Esse filtro serve para casos do sensor conseguir ler o valor real porém as vezes ele lê algum ruído. Pode-se usar com meis leituras do que 5, porém isso pode deixar o programa lento.
+Esse filtro pega mais de uma leitura por iteração do código, ordena as leituras em um vetor e utiliza o valor mediano para ser considerado. Esse filtro serve para casos do sensor conseguir ler o valor real, porém eventualmente lendo algum ruído. Pode-se usar com meis leituras do que 5, porém isso pode deixar o programa lento.
 
 ### Filtro de Média Móvel
 
