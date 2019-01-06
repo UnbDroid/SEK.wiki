@@ -11,6 +11,7 @@
 
 * Escrita
 * Leitura
+* Codigos de Erro
 
 ### Áudio
 * Musicas
