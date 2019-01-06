@@ -23,7 +23,7 @@
 
 ### Comunicação
 
-* [Comunicação entre dois cérebros](https://github.com/UnbDroid/SEK/wiki/Comunicacao-entre-dois-cerebros)
+* [Comunicação entre Cérebros](https://github.com/UnbDroid/SEK/wiki/Comunicacao-entre-dois-cerebros)
 
 ### Motores
 
