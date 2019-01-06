@@ -9,7 +9,7 @@ As células de carga se dividem em duas categorias:
 
 ## Bateria
 
-<img src="https://raw.githubusercontent.com/UnbDroid/SEK/master/ImagensWiki/NXTRechargeBattery.jpg" width="400">
+<img src="https://github.com/UnbDroid/SEK/blob/master/docs/wiki_docs/img/NXTRechargeBattery.jpg" width="400">
 
 As baterias que estão na Droid são de dois tipos. Umas de coloração cinza assim como na figura acima, outras de coloração branca. Assim como as cores são diferentes, temos baterias de diferentes tipos:
 
@@ -38,7 +38,7 @@ Entrada | Pequena
 
 As pilhas são mostradas assim como mostra:
 
-<img src="https://raw.githubusercontent.com/UnbDroid/SEK/master/ImagensWiki/PilhaRecarregavelSony.jpeg" width="400">
+<img src="https://github.com/UnbDroid/SEK/blob/master/docs/wiki_docs/img/PilhaRecarregavelSony.jpeg" width="400">
 
 O funcionamento das pilhas depende da marca e de seu tipo (ou seja, da sua composição quimica).
 
