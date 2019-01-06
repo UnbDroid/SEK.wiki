@@ -1,1 +1,0 @@
-* [X] [Cuidados com pilhas](https://github.com/UnbDroid/SEK/wiki/Cuidados-com-pilhas)
