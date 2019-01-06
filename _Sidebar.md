@@ -39,7 +39,7 @@
 
 * Paralelismo
 
-### Sensores
+### [Sensores](https://github.com/UnbDroid/SEK/tree/master/src/sensores)
 
 * Cor
 * [Giroscópio](https://github.com/UnbDroid/SEK/wiki/Giroscopio)
