@@ -32,7 +32,9 @@ Dentro do repositório _src_, existe uma pasta para cada tópico de programaçã
 │   │   └── linux
 ```
 
-### Contribuindo para o repositório
+### Contribuindo Para o Repositório
+
+Por favor ajude na contribuição do repositório. Sinta-se livre para adicionar tutoriais e dicas que você julgar interessantes. No entanto, na contribuição de código, mantenha a modularização e coloque apenas códigos devidamente testados. Tenha certeza que as suas funções estejam devidamente documentadas, principalmente no arquivo _header_. **Caso esteja em dúvida em como realizar a modularização ou os comentários das funções olhe os arquivos já presentes na pasta _src_.**
 
 
 
