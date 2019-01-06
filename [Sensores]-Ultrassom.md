@@ -1,3 +1,5 @@
+![](https://github.com/UnbDroid/SEK/blob/master/docs/wiki_docs/img/ultrassonic.jpg)
+
 ## Configurando o Sensor
 
 Os Sensores Ultrassônicos (US) são usados para medir distância. Nos sensores utilizados no Kit da Lego podemos realizas sua leitura em centímetros ou em polegadas. Para usá-los é necessário especificar a porta que ele será ligado e configurar o modo de operação dele como Lowspeed utilizando a função `SetSensorLowspeed()`. Para fazer uma leitura basta usar a função `SensorUS()`, essa função inclui um atraso de 15 milisegundos, pois o sensor não suporta leituras mais frequentes.
