@@ -57,4 +57,4 @@
 
 * [Cuidados com Pilhas](https://github.com/UnbDroid/SEK/wiki/%5BCompetição%5D-Cuidados-com-Pilhas)
 * [Dicas Gerais](https://github.com/UnbDroid/SEK/wiki/%5BCompetição%5D-Dicas-Gerais)
-* [Lista de Desejos]()
+* [Lista de Desejos](https://github.com/UnbDroid/SEK/wiki/%5BCompetição%5D-Lista-de-Desejos)
