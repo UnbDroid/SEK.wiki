@@ -29,12 +29,6 @@
 
 * Controle
 
-### Organização do Código
-
-* [Estrutura de Projeto](https://github.com/UnbDroid/SEK/wiki/%5BOrganização%5D-Estrutura-de-Projeto)
-* [Git Flow](https://github.com/UnbDroid/SEK/wiki/%5BOrganização%5D-Git-Flow)
-* Modularização
-
 ### [Paralelismo](https://github.com/UnbDroid/SEK/tree/master/src/paralelismo)
 
 * Paralelismo
@@ -44,6 +38,12 @@
 * Cor
 * [Giroscópio](https://github.com/UnbDroid/SEK/wiki/Giroscopio)
 * [Ultrassom](https://github.com/UnbDroid/SEK/wiki/%5BSensores%5D-Ultrassom)
+
+### Organização do Código
+
+* [Estrutura de Projeto](https://github.com/UnbDroid/SEK/wiki/%5BOrganização%5D-Estrutura-de-Projeto)
+* [Git Flow](https://github.com/UnbDroid/SEK/wiki/%5BOrganização%5D-Git-Flow)
+* Modularização
 
 ### Tratamento de Erros
 
