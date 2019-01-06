@@ -43,7 +43,7 @@
 
 * Cor
 * [Giroscópio](https://github.com/UnbDroid/SEK/wiki/Giroscopio)
-* Ultrassom
+* [Ultrassom](https://github.com/UnbDroid/SEK/wiki/%5BSensores%5D-Ultrassom)
 
 ### Tratamento de Erros
 
