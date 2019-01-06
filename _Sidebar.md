@@ -7,25 +7,25 @@
 
 ## Programação
 
-### Arquivos
+### [Arquivos](https://github.com/UnbDroid/SEK/tree/master/src/arquivos)
 
 * Escrita
 * Leitura
 * Codigos de Erro
 
-### Áudio
+### [Áudio](https://github.com/UnbDroid/SEK/tree/master/src/audio)
 * Musicas
 * Tons e Frequências
 
-### Calibragem
+### [Calibragem](https://github.com/UnbDroid/SEK/tree/master/src/calibragem)
 
 * Fazendo códigos para calibragem
 
-### Comunicação
+### [Comunicação](https://github.com/UnbDroid/SEK/tree/master/src/comunicação)
 
 * [Comunicação entre Cérebros](https://github.com/UnbDroid/SEK/wiki/Comunicacao-entre-dois-cerebros)
 
-### Motores
+### [Motores](https://github.com/UnbDroid/SEK/tree/master/src/motores)
 
 * Controle
 
@@ -35,7 +35,7 @@
 * [Git Flow](https://github.com/UnbDroid/SEK/wiki/%5BOrganização%5D-Git-Flow)
 * Modularização
 
-### Paralelismo
+### [Paralelismo](https://github.com/UnbDroid/SEK/tree/master/src/paralelismo)
 
 * Paralelismo
 
