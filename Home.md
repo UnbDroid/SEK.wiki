@@ -2,47 +2,40 @@
 
 O [IEEE Standard Education Kits](http://www.cbrobotica.org/?page_id=64), antiga categoria IEEE LEGO, tem como objetivo apresentar um desafio estimulante para estudantes de graduação que precisam montar robôs autônomos usando kits educacionais aprovados para a competição.
 
-*Chair*: Marcelo Azevedo (marcelo@camaqua.ifsul.edu.br)
-
+**Chair**: Marcelo Azevedo (marcelo@camaqua.ifsul.edu.br)
 
 ## Sobre Como Usar o Repositório
 
+Este repositório é designado para a devida organização de arquivos, tutoriais e informações sobra a categoria IEEE-SEK.
+
+Na direita, na _sidebar_, você encontrará tutorias e dicas de como começar a desenvolver código para os principais módulos que serão usados na competição. Tais tutoriais devem ser usados com o auxílio dos códigos sobre o assunto, encontrados na pasta _src_.
 
 ### Modularização do Repositório
+
+Por motivos de organização este repositório é organizado de forma modularizada. Na sua raiz, o repósitorio contem o arquivo README, e os diretórios docs, src, firmware e nxc_setup. No diretório de _docs_, devem conter arquivos apenas relacionados à documentações, arquivos de auxílio e possíveis conteúdos referenciados nessa wiki. A pasta _firmware_ contém as versões mais atualizadas do sistema. O _nxc_setup_ contém arquivos para configurar a linguagem NXC no seu sistema. E finalmente, mas mais importante, as pasta _src_ contém todos os códigos aos quais os tutoriais fazem referência.
+
+Dentro do repositório _src_, existe uma pasta para cada tópico de programação mencionado na _sidebar_. Dentro da pasta dos tópicos, haverão outras duas pastas, a _lib_ e a _include_. A pasta _include_ deverá conter os arquivos de cabeçalho (_headers_), nestes arquivos deverão conter as definições das diretivas de pré-processamento e funções de cada biblioteca, **nestes arquivos que estarão os comentários indicando como utilizar as funções**. A pasta _lib_ conterá as declaração das funções definidas em seu _header_.
 
 ```
 ├── /
 │   ├── docs
+│   │   └── wiki_docs
 │   ├── src
+│   │   └── tópico
+│   │   │   ├── lib
+│   │   │   └── include
 │   ├── firmware
+│   │   ├── estável
+│   │   └── instável
 |   └── nxc_setup
+│   │   ├── drivers
+│   │   └── linux
 ```
 
+### Contribuindo para o repositório
 
-Este repositório, como consta o README é para organização de arquivos e informações da SEK. Contudo, não deixe de ler o README somente porque essa mensagem está aqui.
 
-Abaixo contém alguns tutoriais de como utilizar alguns códigos. Assim que possivel, os tutoriais serão feitos. Você pode contribuir com os tutoriais ou mesmo criar códigos exemplos para poderem serem referenciados nos tutoriais aqui presentes.
 
-* [Programação](https://github.com/UnbDroid/SEK/wiki/Programacao)
-    * [X] [Atualizando Firmware NXT](https://github.com/UnbDroid/SEK/wiki/Atualizando-Firmware-NXT)
-    * [X] [NXC para Linux](https://github.com/UnbDroid/SEK/wiki/NXC-para-Linux)
-    * [ ] [Giroscópio](https://github.com/UnbDroid/SEK/wiki/Giroscopio)
-    * [ ] [Manipulando arquivos](https://github.com/UnbDroid/SEK/wiki/Manipulando-arquivos)
-    * [ ] [Códigos para calibragem](https://github.com/UnbDroid/SEK/wiki/Codigos-para-calibragem)
-    * [ ] [Sensores de cor e filtragem](https://github.com/UnbDroid/SEK/wiki/Sensores-de-cor-e-filtragem)
-    * [ ] [Sensor US e filtragem](https://github.com/UnbDroid/SEK/wiki/Sensor-US-e-filtragem)
-    * [ ] [Musicas, tons e frequências](https://github.com/UnbDroid/SEK/wiki/Musicas,-tons-e-frequencias)
-    * [ ] [Debugando códigos](https://github.com/UnbDroid/SEK/wiki/Debugando-codigos)
-    * [X] [Comunicação entre dois cérebros](https://github.com/UnbDroid/SEK/wiki/Comunicacao-entre-dois-cerebros)
-        * [X] [Bluetooth](https://github.com/UnbDroid/SEK/wiki/Bluetooth)
-        * [ ] [Cabos](https://github.com/UnbDroid/SEK/wiki/Cabos)
-    * [ ] [Paralelismo](https://github.com/UnbDroid/SEK/wiki/Paralelismo)
-    * [ ] [Modularização](https://github.com/UnbDroid/SEK/wiki/Modularizacao)
-* [Estrutura Mecânica](https://github.com/UnbDroid/SEK/wiki/Estrutura-Mecanica)
-    * [ ] [Posição de rodas e esteiras](https://github.com/UnbDroid/SEK/wiki/Posicao-de-rodas-e-esteiras)
-    * [ ] [Concentração e distribuição do peso](https://github.com/UnbDroid/SEK/wiki/Concentracao-e-distribuicao-do-peso)
-* [Competição](https://github.com/UnbDroid/SEK/wiki/Competicao)
-    * [X] [Cuidados com pilhas](https://github.com/UnbDroid/SEK/wiki/Cuidados-com-pilhas)
 
 ## Sobre as Equipes Passadas:
 
