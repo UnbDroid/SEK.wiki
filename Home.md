@@ -17,19 +17,19 @@ Por motivos de organização este repositório é organizado de forma modulariza
 Dentro do repositório _src_, existe uma pasta para cada tópico de programação mencionado na _sidebar_. Dentro da pasta dos tópicos, haverão outras duas pastas, a _lib_ e a _include_. A pasta _include_ deverá conter os arquivos de cabeçalho (_headers_), nestes arquivos deverão conter as definições das diretivas de pré-processamento e funções de cada biblioteca, **nestes arquivos que estarão os comentários indicando como utilizar as funções**. A pasta _lib_ conterá as declaração das funções definidas em seu _header_.
 
 ```
-├── /
-│   ├── docs
-│   │   └── wiki_docs
-│   ├── src
-│   │   └── tópico
-│   │   │   ├── lib
-│   │   │   └── include
-│   ├── firmware
-│   │   ├── estável
-│   │   └── instável
-|   └── nxc_setup
-│   │   ├── drivers
-│   │   └── linux
+└── /
+    ├── docs
+    │   └── wiki_docs
+    ├── src
+    │   └── tópico
+    │       ├── lib
+    │       └── include
+    ├── firmware
+    │   ├── estável
+    │   └── instável
+    └── nxc_setup
+        ├── drivers
+        └── linux
 ```
 
 ### Contribuindo Para o Repositório
