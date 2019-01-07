@@ -2,6 +2,9 @@
 
 ![](https://github.com/UnbDroid/SEK/blob/master/docs/wiki_docs/img/logo2.png)
 
+* Planejando sua Abordagem
+* Escrevendo o TDP
+
 ## Firmware
 
 * Atualizando o Firmware do NXT
