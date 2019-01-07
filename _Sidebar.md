@@ -51,14 +51,14 @@
 
 ## Estrutura Mecânica
 
-* Posição de Rodas e Esteiras
-* Peso e Tamanho
-* Estrutura
 * Apoios
+* Estrutura
+* Garras
+* Peso e Tamanho
+* Posição de Rodas e Esteiras
+* Posicionamento do Cérebro
 * Transmissão
 * Transporte de Objetos Externos
-* Garras
-* Posicionamento do Cérebro
 
 ## Competição
 
