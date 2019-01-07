@@ -1,5 +1,7 @@
 ## Sobre a SEK
 
+![](https://github.com/UnbDroid/SEK/blob/master/docs/wiki_docs/img/logo2.png)
+
 O [IEEE Standard Education Kits](http://www.cbrobotica.org/?page_id=64), antiga categoria IEEE LEGO, tem como objetivo apresentar um desafio estimulante para estudantes de graduação que precisam montar robôs autônomos usando kits educacionais aprovados para a competição.
 
 **Chair**: Marcelo Azevedo (marcelo@camaqua.ifsul.edu.br)
