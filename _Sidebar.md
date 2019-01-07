@@ -2,7 +2,7 @@
 
 ![](https://github.com/UnbDroid/SEK/blob/master/docs/wiki_docs/img/logo2.png)
 
-* Planejando sua Abordagem
+* Planejando Sua Abordagem
 * Escrevendo o TDP
 
 ## Firmware
