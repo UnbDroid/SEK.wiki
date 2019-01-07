@@ -51,8 +51,14 @@
 
 ## Estrutura Mecânica
 
-* Posição de rodas e esteiras
-* Concentração e distribuição do peso
+* Posição de Rodas e Esteiras
+* Peso e Tamanho
+* Estrutura
+* Apoios
+* Transmissão
+* Transporte de Objetos Externos
+* Garras
+* Posicionamento do Cérebro
 
 ## Competição
 
