@@ -1,5 +1,5 @@
 
-<img src="https://github.com/UnbDroid/SEK/blob/master/docs/wiki_docs/img/logo2.png" width="600"/>
+<img src="https://github.com/UnbDroid/SEK/blob/master/docs/wiki_docs/img/logo2.png" width="700"/>
 
 
 <br>
