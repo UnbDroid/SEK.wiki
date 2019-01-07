@@ -1,6 +1,7 @@
 <br><br>
 
-![](https://github.com/UnbDroid/SEK/blob/master/docs/wiki_docs/img/logo2.png =400x)
+<img src="https://github.com/UnbDroid/SEK/blob/master/docs/wiki_docs/img/logo2.png" width="800"/>
+
 
 <br><br>
 
