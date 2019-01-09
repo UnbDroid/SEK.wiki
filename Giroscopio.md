@@ -4,12 +4,20 @@
 
 <br>
 
-O sensor giroscópio utilizado está descrito no seguinte link:
-[HiTechnic Gyro](http://www.hitechnic.com/cgi-bin/commerce.cgi?preadd=action&key=NGY1044)
-Como é visto no site, o sensor é da HiTechnic e mede a **velocidade angular** de um único eixo.
+## Sobre o Sensor
 
-Como nas competições esse sensor foi mais utilizado para calcular o ângulo de giro do robô, é necessário que seja feita uma integração númerica simples em software para transformar o valor lido do sensor no ângulo.
+Este sensor giroscópico, criado pela HiTechnic, é dedicado ao kit robótico Lego Mindstorms NXT. Este sensor mede com precisão a rotação do robô usando um giroscópio de eixo único. Especificamente, o sensor giroscópio mede a **velocidade angular** do robô. O sensor giroscópico para o Lego Mindstorms NXT é essencial para todos os robôs em que a rotação é importante.
 
-Um exemplo de código que realiza essa integração pode ser encontrado na pasta de sensores desse git.
+## Configurando
+
+Na maioria dos problemas, não precisamos saber a velocidade angular do robô, e sim seu ângulo de rotação. Logo, utilizamos a saída do sensor para calcular o ângulo de giro do robô, realizando uma integração númerica simples em software.
+
+
+## Offset
+
+
+Como nas competições esse sensor foi mais 
+
+
 
 Falta falar sobre o offset desse sensor.
