@@ -1,3 +1,9 @@
+<br>
+
+![](https://github.com/UnbDroid/SEK/blob/master/docs/wiki_docs/img/gyro.jpg)
+
+<br>
+
 O sensor giroscópio utilizado está descrito no seguinte link:
 [HiTechnic Gyro](http://www.hitechnic.com/cgi-bin/commerce.cgi?preadd=action&key=NGY1044)
 Como é visto no site, o sensor é da HiTechnic e mede a **velocidade angular** de um único eixo.
