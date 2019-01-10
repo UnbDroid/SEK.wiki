@@ -6,12 +6,12 @@ Para o arquivo do NXC, fazemos essa organização em diretórios. Dentro do dire
 
 ```
 ├── root
-│   ├── source
-│   │   ├── include
-│   │   │   ├── teste.h
-│   │   ├── lib
-│   │   │   ├── teste.nxc
-│   │   └── main.nxc
+    └── source
+        ├── include
+        │   └── teste.h
+        ├── lib
+        │   └── teste.nxc
+        └── main.nxc
 ```
 
 ## Motivação
