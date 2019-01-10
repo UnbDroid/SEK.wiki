@@ -48,7 +48,7 @@
 
 * [Estrutura de Projeto](https://github.com/UnbDroid/SEK/wiki/%5BOrganização%5D-Estrutura-de-Projeto)
 * [Git Flow](https://github.com/UnbDroid/SEK/wiki/%5BOrganização%5D-Git-Flow)
-* Modularização
+* [Modularização](https://github.com/UnbDroid/SEK/wiki/%5BOrganização%5D-Modularização)
 
 ### Tratamento de Erros
 
