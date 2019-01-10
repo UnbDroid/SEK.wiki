@@ -72,3 +72,6 @@ int main(){
 ```
 
 ## Observações
+
+* Esta modularização é considerada apenas uma adaptação para a linguagem. A modularização correta não foi feita pois não conseguimos utilizar Makefiles
+* Os `#ifndef` são diretivas de pré-processamento para inclusão condicional. Garantindo que o mesmo arquivo não seja incluido duas vezes.
