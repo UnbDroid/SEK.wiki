@@ -2,6 +2,18 @@
 
 Modularizar é quebrar um problema em pequenas partes, sendo que cada uma dessas partes será responsável pela realização de uma etapa do problema. Por exemplo, se seu problema é criar um robô que simule um ônibus, você pode dividir as partes da programação em movimentação, rota, identificação de pessoas, mecanismos para embarcar os passageiros, e entre diversos outros.
 
+Para o arquivo do NXC, fazemos essa organização em diretórios. Dentro do diretório _source_, devem existir duas pastas e os arquivos principais. A pasta _include_ deverá conter os arquivos de cabeçalho (headers), nestes arquivos conterá as definições das diretivas de pré-processamento e funções de cada biblioteca. A pasta _lib_ conterá as declaração das funções definidas em seu header. E os arquivos que deverão existir na pasta source devem ser somente os quais você compilará para o NXT.
+
+```
+├── root
+│   ├── source
+│   │   ├── include
+│   │   │   ├── teste.h
+│   │   ├── lib
+│   │   │   ├── teste.nxc
+│   │   └── main.nxc
+```
+
 ## Motivação
 
 * Divisão fisica do código de acordo com sua função
@@ -45,6 +57,8 @@ void say_hello(int times){
 ## Incluindo a Modularização
 
 E no arquivo principal contendo a função main() inclui-se o “.nxc” criado, também utilizando aspas.
+
+Arquivo main.nxc:
 
 ```c
 #ifndef INCTEST
