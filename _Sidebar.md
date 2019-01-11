@@ -5,7 +5,7 @@
 * Planejando Sua Abordagem
 * Escrevendo o TDP
 
-## Firmware
+## Preparação
 
 * [Atualizando o Firmware do NXT](https://github.com/UnbDroid/SEK/wiki/%5BFirmware%5D-Atualizando-Firmware-NXT)
 * [NXC para Linux](https://github.com/UnbDroid/SEK/wiki/NXC-para-Linux)
