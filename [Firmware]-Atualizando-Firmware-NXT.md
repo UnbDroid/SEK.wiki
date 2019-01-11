@@ -40,7 +40,7 @@ sudo ./fwflash <caminho para o firmware baixado>
 
 Espere o comando finalizar e confira se o firmware do cérebro foi realmente atualizado, se você foi corajoso(a) suficiente para tentar esse método e assumir o risco de estragar um cérebro, atualize esse git e nos conte se deu certo ou errado!
 
-### Modo de Preparação do Cérebro para Atualização de Firmware:
+## Modo de Preparação do Cérebro para Atualização de Firmware:
 
 Desconecte o cérebro do computador e retire as pilhas ou a bateria de alimentação, note que atrás das pilhas existe um botão preto de borracha, pressione esse botão por no menos 20 segundos e depois recoloque as pilhas/bateria e pressione o botão laranja (liga/desliga) do cérebro, caso ele continue a emitir o som TIC, TIC... está tudo certo.
 
