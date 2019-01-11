@@ -36,7 +36,7 @@
 
 ### [Paralelismo](https://github.com/UnbDroid/SEK/tree/master/src/paralelismo)
 
-* Paralelismo
+* [Multi-Threading]()
 
 ### [Sensores](https://github.com/UnbDroid/SEK/tree/master/src/sensores)
 
