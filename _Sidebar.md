@@ -9,6 +9,7 @@
 
 * [Atualizando o Firmware do NXT](https://github.com/UnbDroid/SEK/wiki/%5BPreparação%5D-Atualizando-Firmware-NXT)
 * [NXC para Linux](https://github.com/UnbDroid/SEK/wiki/NXC-para-Linux)
+* [Usando o EV3](https://github.com/UnbDroid/SEK/wiki/ev3)
 
 ## Programação
 
