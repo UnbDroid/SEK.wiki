@@ -38,7 +38,7 @@ Para enviar códigos do seu computador via ssh para o brick:
 scp codigo.py robot@endereço_ip:~/nome_pasta_brick
 ```
 
-[bash]: https://www.techtudo.com.br/dicas-e-tutoriais/noticia/2016/04/como-instalar-e-usar-o-shell-bash-do-linux-no-windows-10.html
+[bash]: https://github.com/UnbDroid/Wiki/wiki/Linux-no-windows
 
 # Documentação do python para o ev3
 * https://ev3dev-lang.readthedocs.io/projects/python-ev3dev/en/ev3dev-stretch/index.html
