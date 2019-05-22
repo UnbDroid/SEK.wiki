@@ -44,3 +44,8 @@ scp codigo.py robot@endereço_ip:~/nome_pasta_brick
 * https://ev3dev-lang.readthedocs.io/projects/python-ev3dev/en/ev3dev-stretch/index.html
 * https://sites.google.com/site/ev3devpython/learn_ev3_python
 
+### Preparação para começar a programar 
+Instale a biblioteca ev3dev2 usando o comando:
+```
+sudo pip3 install python-ev3dev2
+```
