@@ -7,6 +7,9 @@ O EV3dev é um sistema operacional debian-linux que possibilita sua programaçã
 # Se comunicando com o brick ev3
 Para que seu computador se comunique com o brick e continue conectado com a internet wifi, usaremos uma conexão bluetooth juntamente com uma conexão SSH.
 1. Conecte o computador com o brick por meio de uma conexão bluetooth.
+
+   i. Caso você esteja em um sistema operacional linux, vá em _ver/view_ -> _serviços locais/local services_ -> dar um check na conexão de rede NAP -> escolher o _dnsmasq_ -> colocar o IP: **10.42.0.1** -> aplicar
+
 2. Abra seu terminal linux e digite: 
 ```
 ssh robot@endereço_ip
