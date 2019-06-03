@@ -23,7 +23,7 @@ ssh robot@endereço_ip
 
 Feito os passos acima já é possível acessar os diretórios do brick
 
-### Criando e deletando diretórios 
+### Criando e deletando diretórios e arquivos
 Para criar a pasta entre na pasta específica que deseja criar um diretório ou um arquivo, respectivamente, e digite:
 ```
 mkdir nome_da_pasta | touch nome_do_arquivo
